@@ -4,7 +4,7 @@
 > **Stack:** ROS 2 Humble + Gazebo (Classic) + Cartographer + Nav2, all inside Docker on Fedora host
 > **Last verified:** 2026-08-19
 
-![[gazebo_simulation.png]]
+![[ROS_Simulation/assets/gazebo_simulation.png]]
 
 ---
 
